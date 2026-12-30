@@ -21,7 +21,7 @@ Hands-on implementations and evaluations of core **Convolutional Neural Network 
 ### Architecture Progression
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="CNN Computer Vision Progression" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="CNN Computer Vision Progression" width="100%" />
 </div>
 
 ---
